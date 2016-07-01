@@ -1,4 +1,4 @@
-Hall é um interpretador de algoritmos
+# Hall é um interpretador de algoritmos
 
 
 Ele tem por objetivo tornar o aprendizado de lógica de programação uma disciplina mais atraente. Ele foi desenvolvido para que você, programador iniciante nessa fantástica tecnologia que é a computação, possa criar seus primeiros programas.
@@ -20,7 +20,7 @@ Características:
 
  
 
-Denominação
+## Denominação
  
 A denominação HALL é uma homenagem ao computador da nave Discovery que cruza o espaço para descobrir a origem de um instrumento que seres superiores, oriundos de outro planeta, colocaram na Terra para policiar os homens. O Discovery, um prodígio da técnica é super comandada por um computador, na verdade HAL (Heuristically-programmed ALgorithmic computer) obra prima da geração de computadores.
  
@@ -34,7 +34,7 @@ Hall, do inglês, siginifica entrada, antesala. A idéia básica é preparar voc
 
  
 
-Uma Pequena História
+## Uma Pequena História
 
  
 
